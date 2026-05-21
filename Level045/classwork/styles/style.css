@@ -1,0 +1,19 @@
+
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    gap: 10px;
+    border-radius: 15px;
+    flex-wrap: wrap;
+}
+.box div{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    display: flex;
+    border-radius: 15px;
+}

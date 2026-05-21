@@ -1,0 +1,601 @@
+/* row */
+.maindiv{
+    height: 280px;
+    width: 180px;
+    border: 2px solid,black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.maindiv div{
+    background-color: crimson;
+    border-radius: 10px;
+    gap: 20px;
+
+    display: flex;
+    flex-direction: row;
+}
+.row1{
+    height: 60px;
+    width: 30px;
+}
+.row2{
+    height: 60px;
+    width: 60px;
+}
+.row3{
+    height: 60px;
+    width: 90px;
+}
+
+
+/* column */
+.maindiv2{
+    height: 280px;
+    width: 180px;
+    border: 2px solid,black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.maindiv2 div{
+    background-color: crimson;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+.row11{
+    height: 30px;
+    width: 60px;
+}
+.row22{
+    height: 60px;
+    width: 60px;
+}
+.row33{
+    height: 90px;
+    width: 60px;
+}
+
+
+/* rowreverse */
+.maindiv3{
+    height: 280px;
+    width: 180px;
+    border: 2px solid,black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.maindiv3 div{
+    background-color: crimson;
+    border-radius: 10px;
+    gap: 20px;
+
+    display: flex;
+    flex-direction: row-reverse;
+}
+.row30{
+    height: 60px;
+    width: 30px;
+}
+.row20{
+    height: 60px;
+    width: 60px;
+}
+.row10{
+    height: 60px;
+    width: 90px;
+}
+
+
+/* columnreverse */
+.maindiv4{
+    height: 280px;
+    width: 180px;
+    border: 2px solid,black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.maindiv4 div{
+    background-color: crimson;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column-reverse;
+}
+.row330{
+    height: 30px;
+    width: 60px;
+}
+.row220{
+    height: 60px;
+    width: 60px;
+}
+.row110{
+    height: 90px;
+    width: 60px;
+}
+
+
+/* flexstart */
+
+#body1{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    height: 300px;
+    width: 300px;
+    border: solid black 1px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 5px;
+}
+
+.box div{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: brown;
+    align-items: center;
+}
+
+.n1{
+    height: 50px;
+    width: 50px;
+}
+
+.i2{
+    height: 90px;
+    width: 50px;
+}
+
+.ga3{
+    height: 70px;
+    width: 50px;
+}
+
+
+
+/* center */
+
+#body1{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box1{
+    height: 300px;
+    width: 300px;
+    border: solid black 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.box1 div{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: brown;
+    align-items: center;
+}
+
+.ni1{
+    height: 50px;
+    width: 50px;
+}
+
+.g2{
+    height: 90px;
+    width: 50px;
+}
+
+.er3{
+    height: 70px;
+    width: 50px;
+}
+
+/* flexend */
+
+#chiti_romelic_darbis{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elguja_romelic_aris_7_wlis{
+    height: 300px;
+    width: 300px;
+    border: solid black 1px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+}
+
+.elguja_romelic_aris_7_wlis div{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: brown;
+    align-items: center;
+}
+
+.lomi1{
+    height: 50px;
+    width: 50px;
+}
+
+.lomi2{
+    height: 90px;
+    width: 50px;
+}
+
+.lomi3{
+    height: 70px;
+    width: 50px;
+}
+
+/* strech */
+
+#emzari_ukve_97_wleia_pirveli_klasis_gamocdas_abarebs{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.emzari_romelic_aris_100_wlis{
+    height: 300px;
+    width: 300px;
+    border: solid black 1px;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 5px;
+}
+
+.emzari_romelic_aris_100_wlis div{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: brown;
+    align-items: center;
+}
+
+.madona_koidze{
+    height: 300px;
+    width: 50px;
+}
+
+.temurwkonia{
+    height:300px;
+    width: 50px;
+}
+
+.guram_sherodzia{
+    height: 300px;
+    width: 50px;
+}
+
+/* flexstartjustify */
+
+.container1{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    gap: 5px;
+
+}
+
+.container1 div{
+    background-color: rgb(214, 6, 6);
+    display: flex;
+    border-radius: 10px;
+    justify-content: flex-start;
+}
+
+.child, .child1{
+    height: 150px;
+    width: 25px;
+}
+
+.child0{
+    height: 150px;
+    width: 50px;
+}
+
+/* justifycenter */
+
+.container0{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.container0 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+/* justyfiflexend*/
+
+.perent{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.perent div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+/* spacebetween */
+
+.perent1{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.perent1 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+/* spacearound */
+
+.perent2{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.perent2 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+/* spaceevenly */
+
+.perent3{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.perent3 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+/* alginflexstart */
+
+.mshobeli{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.mshobeli div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}
+
+/* alginflexcenter */
+
+.mshobeli1{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.mshobeli1 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}
+
+/* alginflexend */
+
+.mshobeli2{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: flex-end;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.mshobeli2 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}
+
+/* alginspacebetween */
+
+.mshobeli3{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.mshobeli3 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}
+
+/* alginspacearound */
+
+.perenti{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: space-around;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.perenti div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}
+
+/* alginstretch */
+
+.perenti1{
+    height: 300px;
+    width: 200px;
+    border: solid black 2px;
+    display: flex;
+    align-content: stretch;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.perenti1 div{
+    background-color: rgb(214, 6, 6);
+    border-radius: 10px;
+}
+
+.row101{
+    height: 50px;
+    width: 30px;
+}
+
+.row202{
+    height: 50px;
+    width: 60px;
+}
+
+.row303{
+    height: 50px;
+    width: 90px;
+}

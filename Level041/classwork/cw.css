@@ -1,0 +1,20 @@
+.box{
+    width: 500px;
+    height: 500px;
+    background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,1));
+}
+.box2{
+    width: 50%;
+    height: 50%;
+    background-image: linear-gradient(-90deg, red, blue);
+}
+.box3{
+    width: 100vh;
+    height: 50vh;
+    background-image: linear-gradient(black);
+}
+.box4{
+    width: 2rem;
+    height: 2rem;
+    background-image: linear-gradient(blue);
+}

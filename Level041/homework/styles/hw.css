@@ -1,0 +1,27 @@
+body{
+    height: 100vh;
+}
+.box{
+    display: flex;
+    text-align: center;
+}
+.sa{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+.sa01{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+.sa02{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+.sa03{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 0, 0)    
+}

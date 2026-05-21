@@ -1,0 +1,17 @@
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+    gap: 5px;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
